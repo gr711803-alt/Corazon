@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Gatito ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="inicio" class="pantalla activa">
+  <button class="btn" onclick="abrir()">💌 Ábrelo</button>
+</section>
+
+<section id="historia" class="pantalla">
+  <h1>Gatito moso ❤️</h1>
+  <p class="frase">Desde que llegaste, mi mundo tiene sentido ✨</p>
+
+  <div class="corazon" onclick="siguienteMensaje()"></div>
+  <p id="mensaje">Haz clic en el corazón 💖</p>
+
+  <h3>Desde el 23/05/2020</h3>
+  <p id="tiempo"></p>
+
+  <button class="btn" onclick="toggleMusica()">🎵 Música</button>
+  <button class="btn" onclick="mostrarGaleria()">Ver recuerdos 📸</button>
+</section>
+
+<section id="galeria" class="pantalla">
+  <h2>Nuestros recuerdos ❤️</h2>
+  <div class="grid">
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+  </div>
+  <button class="btn" onclick="volver()">Volver</button>
+</section>
+
+<audio id="musica" loop>
+  <source src="nena-maldicion.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
